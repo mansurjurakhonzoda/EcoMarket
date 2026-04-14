@@ -1,0 +1,182 @@
+* {
+  margin: 0px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+body {
+  background-color: #eaf9ff;
+}
+.head {
+  width: 1278px;
+  height: 72px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-weight: 700;
+  border: 1px solid #cccccc;
+  box-shadow: 1px 1px 10px #cccccc;
+}
+.name {
+  width: 170px;
+  height: 35px;
+}
+h1 {
+  color: #ff5a30;
+  font-size: 34px;
+  display: inline;
+}
+.h1 {
+  color: #0055ff;
+  font-size: 34px;
+}
+.sslki {
+  width: 336px;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+a {
+  font-size: 17px;
+  border-radius: 20px;
+  background-color: #f4f8fb;
+  text-decoration: none;
+  color: #000;
+  text-align: center;
+  padding-top: 10px;
+}
+.kat {
+  width: 98px;
+  height: 30px;
+}
+.kor {
+  width: 101px;
+  height: 30px;
+}
+.kon {
+  width: 113px;
+  height: 30px;
+}
+.body {
+  width: 1100px;
+  height: 1000px;
+  margin: 50px 82px;
+}
+.img {
+  width: 1100px;
+  height: 300px;
+  border-radius: 20px;
+  background-image: url("./food.png");
+  background-position: top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  color: #ffffff;
+}
+.vegitables {
+  font-size: 37px;
+  font-weight: 700;
+  text-align: center;
+  padding-top: 86px;
+}
+.vegetables {
+  font-size: 16px;
+  margin-top: 10px;
+  font-weight: 400;
+  text-align: center;
+}
+.black {
+  color: #01017d;
+  text-align: left;
+}
+.tovari {
+  width: 1100px;
+  height: 580px;
+  flex-shrink: 0;
+  display: flex;
+  overflow: auto;
+  margin-top: 30px;
+}
+.tovar {
+  width: 270px;
+  height: 525px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  margin-right: 20px;
+}
+.product {
+  width: 260px;
+  height: 26px;
+  padding: 77px 0px;
+  text-align: center;
+  margin: 0px 5px;
+  color: #ffffff;
+  font-size: 25px;
+}
+.one {
+  background-color: #93f493;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+.two {
+  background-color: #bd93f4;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+.imya {
+  width: 155px;
+  height: 25px;
+  color: #01017d;
+  font-size: 21px;
+  margin: 22px 20px;
+  font-weight: 700;
+}
+.informat {
+  width: 210px;
+  height: 150px;
+  font-size: 15px;
+  font-weight: 400;
+  margin-left: 18px;
+}
+.info {
+  width: 225px;
+  height: 74px;
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 18px;
+}
+.cena {
+  width: 60px;
+  height: 26px;
+  font-size: 20px;
+  color: #2f7ea1;
+  margin: 10px 20px;
+  font-weight: 700;
+}
+.inf {
+  height: 100px;
+}
+.korzina {
+  width: 120px;
+  height: 24px;
+  font-size: 16px;
+  color: #ffffff;
+  padding: 10px 0px;
+  background: #eb6d4d;
+  text-align: center;
+  border-radius: 24px;
+  margin-left: 18px;
+}
+.end {
+  width: 1278px;
+  height: 72px;
+  background: #18314f;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 150px;
+}
+.endi {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+}

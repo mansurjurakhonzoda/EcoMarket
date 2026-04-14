@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoMarket</title>
+    <link rel="stylesheet" href="./Homework3.css" />
+    <link rel="icon" href="./icon.market.png" />
+  </head>
+  <body>
+    <div class="head">
+      <div class="name">
+        <h1>Eco</h1>
+        <span class="h1">Market</span>
+      </div>
+
+      <div class="sslki">
+        <a href="./Homework.html" class="kat">Каталог</a>
+        <a href="./Homework2.html" class="kor">Корзина</a>
+        <a href="./Homework3.html" class="kon">Контакты</a>
+      </div>
+    </div>
+
+    <div class="body">
+      <p class="vegitables black">Оформление заказа</p>
+      <form action="form">
+        <fieldset>
+          <legend>Личные данные</legend>
+
+          <label for="name">Ваше имя *</label><br />
+          <input type="text" placeholder="Иван Петров" id="name" />
+
+          <label for="email">Email *</label><br />
+          <input type="email" placeholder="ivan@example.com" id="email" />
+
+          <label for="tel">Телефон</label><br />
+          <input type="tel" placeholder="+7 999 123-45-67" id="tel" />
+        </fieldset>
+
+        <fieldset class="sposob">
+          <legend>Способ доставки</legend>
+
+          <label for="">Выберите вариант</label><br />
+          <select>
+            <option value="">Курьер (500 ₽)</option>
+            <option value="">Курьер (1000 ₽)</option>
+            <option value="">Курьер (1500 ₽)</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Комментарий к заказу</legend>
+
+          <input
+            type="text"
+            placeholder="Укажите удобное время доставки или пожелания..."
+            maxlength="500px"
+            id="big"
+          />
+        </fieldset>
+
+        <button>Отправить заказ</button>
+      </form>
+
+      <div class="magazine">
+        <h2>Наш магазин</h2>
+        <h3 class="blick"><b>Адрес:</b> г. Москва, ул. Зелёная, 15</h3>
+        <h3 class="blick"><b>Режим работы:</b> Ежедневно 10:00– 20:00</h3>
+        <h3 class="niz"><b>Телефон:</b> +7 (495) 123-45-67</h3>
+
+        <p class="ay"><i>Мы в соцсетях:</i></p>
+        <a href="https://t.me/rahmatjon24" class="soc">Instagram</a>
+        <a href="https://t.me/rahmatjon24" class="soc wi">Telegram</a>
+
+        <p class="card">
+          Карта-схема: станция метро "Ботанический сад", выход к ТЦ "Эко". Вход
+          со стороны парка.
+        </p>
+      </div>
+
+      <div class="informat">
+        <h2>Важная информация</h2>
+        <p class="ay">
+          Мы заботимся об экологии: вся упаковка биоразлагаемая. При заказе от
+          2000 ₽ доставка бесплатно. Возврат товара в течение 14 дней. Здесь
+          находится дополнительная информация о заказе и доставке контейнера. Вы
+          можете прокручивать, чтобы прочитать полностью.
+        </p>
+      </div>
+    </div>
+
+    <div class="end">
+      <p class="endi">© 2025 EcoMarket — природа в каждой детали</p>
+    </div>
+  </body>
+</html>
